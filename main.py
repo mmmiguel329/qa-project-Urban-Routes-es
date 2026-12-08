@@ -57,7 +57,9 @@ class UrbanRoutesPage:
     card_number_input = (By.ID, 'number')
     card_code_input = (By.XPATH, "//input[@id='code' and @class='card-input']")
     link_card_button = (By.XPATH, "//div[@class='pp-buttons']//button[text()='Agregar' or text()='Enlace']")
-    close_payment_modal_button = (By.XPATH, "(//div[@class='payment-picker open']//button[@class='close-button section-close'])[1]")
+    close_payment_modal_button = (
+        By.XPATH,
+        "(//div[@class='payment-picker open']//button[@class='close-button section-close'])[1]")
     payment_method_label = (By.CLASS_NAME, 'pp-value-text')
 
     # Localizadores de requisitos del viaje
